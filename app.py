@@ -7,6 +7,8 @@ from flask_sqlalchemit import SQLAlchemy
 from PIL import Image
 from werkzeug.utils import secure_filename
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 app.secret_key = 'supersecretkey'
 
